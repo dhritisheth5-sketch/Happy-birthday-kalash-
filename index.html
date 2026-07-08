@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Kalash 💗</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(#0b0b3d,#1d1145,#2b1055);
+overflow:hidden;
+font-family:Arial,sans-serif;
+color:white;
+text-align:center;
+}
+
+h1{
+font-size:40px;
+animation:glow 2s infinite alternate;
+}
+
+p{
+font-size:20px;
+}
+
+button{
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:40px;
+background:pink;
+cursor:pointer;
+margin-top:20px;
+}
+
+.star{
+position:absolute;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+animation:twinkle 2s infinite;
+}
+
+@keyframes twinkle{
+50%{opacity:0.2;}
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px pink;}
+to{text-shadow:0 0 30px white;}
+}
+</style>
+</head>
+
+<body>
+
+<div>
+<h1>Happy Birthday Chocolate 🍫💗</h1>
+
+<p>✨ A little surprise made with lots of love ✨</p>
+
+<button onclick="next()">Open Surprise 💖</button>
+
+</div>
+
+<script>
+
+for(let i=0;i<120;i++){
+let s=document.createElement("div");
+s.className="star";
+s.style.left=Math.random()*100+"%";
+s.style.top=Math.random()*100+"%";
+s.style.animationDelay=Math.random()*2+"s";
+document.body.appendChild(s);
+}
+
+function next(){
+alert("Next page will be the secret password (2403) ❤️");
+}
+
+</script>
+
+</body>
+</html>
